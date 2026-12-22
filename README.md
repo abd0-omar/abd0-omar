@@ -1,17 +1,23 @@
 ## Hi, I'm Abdelrahman Omar (Abdo)
-I'm a software engineer focused on building type safe, performant systems and learning about distributed systems.
+**Software Engineer** based in **Dubai, UAE** — building Rust backend services, distributed systems, and high-throughput APIs.
 
-### What I work on
+### Featured Work
 
-* Backend systems in Rust
-* Concurrency & async programming (actors, mutex, locks)
-* Open source contributions
+- **[newzletter](https://github.com/abd0-omar/newzletter)** ([live at talga.dev](https://talga.dev)) — Production Rust newsletter API & async worker engine (Axum, SQLx, SQLite + Litestream S3, Redis, Fly.io)
+- **[stakpak/agent](https://github.com/stakpak/agent/pulls?q=is%3Apr+author%3Aabd0-omar+is%3Amerged)** — 6+ merged security-hardening PRs (Tokio actor-model secret redaction in [PR #354](https://github.com/stakpak/agent/pull/354), Rust MCP client integration) for an AI DevOps agent acquired by Vercel
+- **[todoapp_graphql](https://github.com/abd0-omar/todoapp_graphql)** — Hexagonal-architecture GraphQL monorepo with Rust (Axum, async-graphql, PostgreSQL, Redis) and React/TypeScript
+- **[cinema-booking-app](https://github.com/abd0-omar/cinema-booking-app)** — Concurrent Rust seat-booking backend with Redis pessimistic holds, SQLite persistence, and Ed25519 JWT auth
+- **[azizo](https://github.com/abd0-omar/azizo)** ([crates.io](https://crates.io/crates/azizo-core)) — Reverse-engineered Rust crate (Apache-2.0) for Windows ASUS Splendid display control
 
 ## Recent activity
 
 
 
 ### Recent Pull Requests
+
+- [Fix typo in instructions for compareShinyPower](https://github.com/exercism/elm/pull/806) in [`exercism/elm`](https://github.com/exercism/elm)
+
+- [Migrate from chrono to jiff](https://github.com/sharno/salah-rs/pull/1) in [`sharno/salah-rs`](https://github.com/sharno/salah-rs)
 
 - [match TraceLayer documentation link version](https://github.com/tokio-rs/axum/pull/3898) in [`tokio-rs/axum`](https://github.com/tokio-rs/axum)
 
@@ -29,13 +35,11 @@ I'm a software engineer focused on building type safe, performant systems and le
 
 - [Feature/improve password security](https://github.com/stakpak/agent/pull/377) in [`stakpak/agent`](https://github.com/stakpak/agent)
 
-- [fix test: use `config.store_path` (temp dir) instead of deafult home path](https://github.com/stakpak/agent/pull/375) in [`stakpak/agent`](https://github.com/stakpak/agent)
-
-- [Fix PowerShell command syntax in README](https://github.com/metacall/install/pull/43) in [`metacall/install`](https://github.com/metacall/install)
-
 
 
 ### Contact
+- 🌐 [Portfolio (talga.dev)](https://talga.dev)
 - 📄 [CV](https://drive.google.com/file/d/1_-vuaTUpLmBy8EY4ivTjZRMsQOx65ogk/view?usp=sharing)
-- 💼 [LinkedIn](https://www.linkedin.com/in/abdelrahman-omar-739126248/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/abdelrahman-omar-dev)
 - 📫 abdelrahman.omar.elgendy@gmail.com
+- 📞 +971 50 198 1398 · Dubai, UAE
