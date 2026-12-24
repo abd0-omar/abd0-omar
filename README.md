@@ -1,5 +1,5 @@
 ## Hi, I'm Abdelrahman Omar (Abdo)
-**Software Engineer** based in **Dubai, UAE** — building Rust backend services, fullstack web APIs, and automated data pipelines.
+**Software Engineer** based in **Dubai, UAE** — building Rust backend services, distributed systems, and high-throughput APIs.
 
 ### Featured Work
 
